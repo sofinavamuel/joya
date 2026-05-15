@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FLOEMA | Our Story &amp; Craftsmanship</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-container": "#f0ede8",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#524700",
+                        "inverse-surface": "#31302d",
+                        "secondary": "#645d5f",
+                        "surface-variant": "#e5e2dd",
+                        "on-surface": "#1c1c19",
+                        "secondary-container": "#e7dde0",
+                        "surface": "#fcf9f4",
+                        "surface-container-highest": "#e5e2dd",
+                        "surface-bright": "#fcf9f4",
+                        "outline": "#79776f",
+                        "tertiary-fixed-dim": "#dac769",
+                        "inverse-primary": "#cac6bf",
+                        "primary-fixed": "#e6e2da",
+                        "on-tertiary-container": "#766712",
+                        "linen": "#F2EFEA",
+                        "outline-variant": "#cac6bd",
+                        "on-secondary-fixed-variant": "#4b4547",
+                        "on-primary-fixed-variant": "#484741",
+                        "on-primary-container": "#696761",
+                        "deep-forest": "#042D2B",
+                        "primary": "#605e58",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#eae0e2",
+                        "on-secondary-fixed": "#1f1a1c",
+                        "on-error": "#ffffff",
+                        "primary-container": "#ebe7df",
+                        "secondary-fixed-dim": "#cec4c6",
+                        "on-secondary-container": "#686163",
+                        "tertiary-container": "#fce887",
+                        "primary-fixed-dim": "#cac6bf",
+                        "surface-container-low": "#f6f3ee",
+                        "on-surface-variant": "#484740",
+                        "on-primary-fixed": "#1c1c17",
+                        "pale-gold": "#E9E778",
+                        "tertiary": "#6c5e06",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-fixed": "#211b00",
+                        "inverse-on-surface": "#f3f0eb",
+                        "on-background": "#1c1c19",
+                        "background": "#fcf9f4",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#ebe8e3",
+                        "surface-tint": "#605e58",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcdad5",
+                        "charcoal": "#241F21",
+                        "tertiary-fixed": "#f7e382"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "unit": "4px",
+                        "margin-desktop": "80px",
+                        "margin-mobile": "20px",
+                        "container-max": "1440px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["EB Garamond"],
+                        "body-md": ["Hanken Grotesk"],
+                        "button": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "display-lg": ["EB Garamond"],
+                        "display-lg-mobile": ["EB Garamond"],
+                        "headline-md": ["EB Garamond"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.03em", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f4; /* background */
+            color: #1c1c19; /* on-surface */
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-underline-offset {
+            text-underline-offset: 8px;
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md overflow-x-hidden">
+<div class="fixed inset-0 grain-overlay z-[100]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface dark:bg-on-surface border-b border-secondary/10">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-8 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<span class="material-symbols-outlined text-primary cursor-pointer scale-100 active:scale-95 transition-transform duration-400">menu</span>
+<div class="hidden md:flex gap-10">
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400 ease-in-out" href="#">COLLECTIONS</a>
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface dark:text-inverse-on-surface border-b border-on-surface pb-1" href="#">OUR STORY</a>
+</div>
+</div>
+<a class="font-headline-lg text-headline-lg text-on-surface dark:text-inverse-on-surface tracking-widest" href="/">FLOEMA</a>
+<div class="flex items-center gap-8">
+<div class="hidden md:flex gap-10">
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400 ease-in-out" href="#">CRAFTSMANSHIP</a>
+</div>
+<span class="material-symbols-outlined text-primary cursor-pointer scale-100 active:scale-95 transition-transform duration-400">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section: Editorial Storytelling -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-7 relative order-2 md:order-1">
+<img class="w-full aspect-[4/5] object-cover filter grayscale-[20%]" data-alt="A close-up, high-resolution shot of a master woodworker's hands meticulously carving a piece of sustainable oak. The lighting is soft and natural, coming from a nearby window, highlighting the fine wood dust and the texture of the grain. The studio environment is minimalist and clean, reflecting an artisanal and luxury aesthetic with neutral earthy tones. The focus is sharp on the interaction between the tool and the wood, conveying a sense of deep focus and quiet craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZos7oHQQVxkCIZc08EstV5Y24VUURuMnTSVzrPgXK57mvMQtgT0ptJElQda8FRKa0IXBCPv35zaU6MyVNiSC8V6bPh0bWSgAkvIfxmtVOMBKvJVWKCi_inq0FaSYzT0H9YslysM9I7AR4_1Utx2pbyMbhUVkf6wXI1IoLzfa497jNDeWGaSucXHuzV7XHa_woPe8qg6CCut5MkMCwrUWmMWIrYmtt78AHrrqeeL1PvZE8xlHYXVCnKqqnAqUBThHU_b-UeT_NNH4"/>
+<div class="absolute -bottom-8 -right-8 bg-surface-container p-8 hidden md:block border border-secondary/5">
+<p class="font-label-sm text-label-sm text-secondary uppercase tracking-widest mb-2">Est. 2007</p>
+<p class="font-headline-md text-headline-md max-w-[240px]">Deeply rooted in the soil of Tuscany.</p>
+</div>
+</div>
+<div class="md:col-span-5 md:pl-12 order-1 md:order-2 mb-12 md:mb-0">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-8">Quietly Crafting the Future.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 leading-relaxed">
+                        At Floema, we believe that objects carry the soul of their making. Our journey began in a small workshop in Fiesole, driven by a single mandate: to honor the material and the hand that shapes it.
+                    </p>
+<a class="font-button text-button uppercase tracking-widest border-b border-primary pb-2 inline-block hover:text-primary-container transition-all duration-400" href="#process">Explore our process</a>
+</div>
+</div>
+</section>
+<!-- The Workshop Mosaic (Asymmetric Bento-like Grid) -->
+<section class="bg-primary-container/30 py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-20 text-center max-w-2xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-4">Handmade in Fiesole</h2>
+<p class="font-body-md text-body-md text-on-surface-variant italic">Every piece is born from a dialogue between heritage techniques and contemporary minimalism.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+<div class="space-y-12">
+<div class="group">
+<img class="w-full aspect-square object-cover mb-6" data-alt="A wide-angle shot of a bright, sunlit artisanal furniture workshop. Long wooden benches are organized neatly with traditional hand tools lined up against a white brick wall. The floor is clean concrete with patches of warm sunlight. The overall atmosphere is serene, organized, and breathes a high-end minimalist luxury brand identity. The color palette is composed of warm whites, natural wood, and subtle charcoal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCspCew9gPOejUJsuRyGZyvN1gB46JeSATxOeUO8PvF_B7EA9pjZBRHHjZW9m7sPpKbPpOt-ZMjQF28hyfqzqawI-KyxBlsrMl6vNrQTiUXAZMzFmAtlH8k1cLPVAeurPfZKZOCjJ63c0uvVVKSjL8NofGRKfz-i5OU-PjRa7ZBm3cThN2emykX6z6B94ZoIkzN64Wct_UEH3hhytLUBxJzwr6CskFo0R1lGD6AjNrhqR63A518y0SEU5z-VDvZR4EXDuxJTf5OlgA"/>
+<h3 class="font-headline-md text-headline-md">The Canvas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our workshop is a sanctuary of focus, where natural light dictates the rhythm of our work.</p>
+</div>
+</div>
+<div class="md:mt-24 space-y-12">
+<div class="group">
+<img class="w-full aspect-[3/4] object-cover mb-6" data-alt="An artistic, high-contrast photograph of raw, sustainably sourced lumber stacked vertically against a dark background. The textures of the bark and the smooth sawn surfaces are emphasized by a single directional light source. The mood is dramatic and sophisticated, highlighting the raw beauty of natural materials. The image follows a high-end editorial style suitable for a luxury minimalist brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjvf1yy-jNphD15jceKMcpBg4rDY0kiqjORSDBUBgopCeIL1AgNdMwro6fkgVK_aJYwgcemxu1vTOJdjDVasuInjKlJYpP7HsXiHIzcUsvnDLnImTTw7jozjAnP2tQojkNCjLGwibiRyV5B6MU-RQsNXnajZ01YzxLExVV-NaupUzZbOPb1rk4Aup00lpXUjyYXNY6caFYCg5YbYLbTElvBz5ZdZ3oXimkcjmewNxybc0wFyd8HGlLUL4Zt9BHvd55pA5AFGtbrfI"/>
+<h3 class="font-headline-md text-headline-md">Ethical Sourcing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We only partner with FSC-certified forests within a 100km radius of our studio to ensure a traceably low carbon footprint.</p>
+</div>
+</div>
+<div class="space-y-12">
+<div class="group">
+<img class="w-full aspect-square object-cover mb-6" data-alt="Detailed macro photography of a finished wood joint, showing the incredible precision of a dovetail connection. The wood has a silky, matte finish with a visible fine grain. The lighting is soft and even, highlighting the seamless integration of the two pieces. This visual emphasizes the artisanal quality and attention to detail that defines the brand's handmade philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIBFMGzRos_GV68PrW15z3urMAeZBQlNOegVUfZzGAB7VGGCJvd2eh5qEBOa6HGHBpEk5SlzoEcc47AG0LJQX5aQEfvmGYRIInqbtAgVm60STVPmhQrNRxHXkDzqpKntiKZb4SotDRp1rVtU0CdrbbvviAgjPTnPrvP290ghK62zYdyh0AhIbiidXelFBAZaZRJhznWG-Dv-4_uEvXGHwNoUyVWvaLTW2aYisxmGvsyiqfzZ8fLI5FxSyT1PMBTjCnI8KyJfszD0E"/>
+<h3 class="font-headline-md text-headline-md">The Detail</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Patience is our primary tool. A single joint may take hours of hand-refinement until it achieves structural perfection.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="py-section-gap px-margin-mobile">
+<div class="max-w-4xl mx-auto text-center border-y border-secondary/10 py-20">
+<blockquote class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg italic mb-10 text-primary">
+                    "We think outdoor furniture should look and feel good while doing good for our planet."
+                </blockquote>
+<cite class="font-label-sm text-label-sm uppercase tracking-[0.3em] text-secondary not-italic">— Luca Moretti, Founder</cite>
+</div>
+</section>
+<!-- Manifesto / Final Spread -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-section-gap items-center">
+<div class="space-y-12">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg">Made to last, designed to endure.</h2>
+<div class="space-y-6 max-w-lg">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Going beyond the expected is our calling. True sustainability demands creativity to be aligned with strict principles and answer to the highest standards.
+                        </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            It keeps us on a journey of innovation, meticulously crafting each project to keep the environment on our side. No shortcuts, no compromises—just pure, artisanal minimalism.
+                        </p>
+</div>
+<div class="pt-8">
+<form class="max-w-md">
+<label class="font-label-sm text-label-sm uppercase mb-4 block">Join our community</label>
+<div class="flex border-b border-on-surface pb-2">
+<input class="bg-transparent border-none focus:ring-0 w-full font-button text-button placeholder:text-on-surface-variant/50" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="material-symbols-outlined text-primary">arrow_forward</button>
+</div>
+</form>
+</div>
+</div>
+<div class="relative">
+<img class="w-full aspect-[4/5] object-cover" data-alt="A minimalist architectural outdoor space at dusk, featuring a single, beautifully crafted wooden bench from the Floema collection. The bench is positioned against a raw concrete wall with a single small olive tree nearby. The sky is a soft gradient of indigo and pale orange. The lighting is cinematic, accentuating the clean lines and artisanal texture of the furniture piece. This high-end lifestyle shot captures the essence of the brand's 'Artisanal Minimalism' aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDalTcjeRuIA_-1lhSIpGeqZDi4lQgoTacg6xjHCzrQO7IfSiD48Wl0hGHe-Uu1wBPbhsfRi8PvJ14lHdyKEQRurvq46i0nkIQYX1fVEPexMxkOMGfeWAqeSMCN5nv-Lq9pqnpiwvOB7_dce3dveJenJrfCmzvEACDts0HDdisu0YKgnTsczqDbZU5g1orV6jF4_uQ0oH4YzaXnQ4-foUuzw_8Zr3GRtSgJS4nz2_MCWX_EbjdxNWdA7_Ya8CFDCYgmHwirR0efbbY"/>
+<div class="absolute inset-0 border-[20px] border-surface/30 m-8"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-inverse-surface border-t border-secondary/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto gap-12">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="font-headline-md text-headline-md text-on-surface dark:text-inverse-on-surface tracking-widest">FLOEMA</span>
+<p class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant">© 2024 FLOEMA. ARTISANAL MINIMALISM.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">PRIVACY POLICY</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">TERMS OF SERVICE</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">SHIPPING &amp; RETURNS</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">CONTACT</a>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-400">language</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-colors duration-400">share</span>
+</div>
+</div>
+<div class="bg-pale-gold text-on-tertiary-fixed py-4 text-center">
+<p class="font-button text-button uppercase tracking-[0.3em]">Handmade in Tuscany</p>
+</div>
+</footer>
+</body></html>
