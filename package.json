@@ -1,0 +1,19 @@
+{
+  "name": "joya",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/catalogo.js --bundle --minify --outfile=dist/catalogo.js && esbuild src/producto.js --bundle --minify --outfile=dist/producto.js && esbuild src/home.js --bundle --minify --outfile=dist/home.js",
+    "dev": "esbuild src/catalogo.js --bundle --outfile=dist/catalogo.js && esbuild src/producto.js --bundle --outfile=dist/producto.js && esbuild src/home.js --bundle --outfile=dist/home.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@insforge/sdk": "^1.2.9"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
