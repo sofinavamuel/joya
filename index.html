@@ -1,1077 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Joya — Design with AI</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
 
-    :root {
-      --bg: #111215;
-      --bg-elevated: #191b20;
-      --bg-card: #1e2028;
-      --border: #2a2d37;
-      --text: #f0f0f2;
-      --text-secondary: #8b8fa3;
-      --text-tertiary: #5c5f6e;
-      --accent: #7c5cfc;
-      --accent-hover: #6a48e8;
-      --accent-glow: rgba(124, 92, 252, 0.15);
-      --success: #34d399;
-      --radius: 12px;
-      --radius-lg: 20px;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', -apple-system, sans-serif;
-      font-size: 16px;
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FLOEMA | Artisanal Minimalism</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f4; /* background from config */
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "surface-container": "#f0ede8",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#524700",
+                      "inverse-surface": "#31302d",
+                      "secondary": "#645d5f",
+                      "surface-variant": "#e5e2dd",
+                      "on-surface": "#1c1c19",
+                      "secondary-container": "#e7dde0",
+                      "surface": "#fcf9f4",
+                      "surface-container-highest": "#e5e2dd",
+                      "surface-bright": "#fcf9f4",
+                      "outline": "#79776f",
+                      "tertiary-fixed-dim": "#dac769",
+                      "inverse-primary": "#cac6bf",
+                      "primary-fixed": "#e6e2da",
+                      "on-tertiary-container": "#766712",
+                      "linen": "#F2EFEA",
+                      "outline-variant": "#cac6bd",
+                      "on-secondary-fixed-variant": "#4b4547",
+                      "on-primary-fixed-variant": "#484741",
+                      "on-primary-container": "#696761",
+                      "deep-forest": "#042D2B",
+                      "primary": "#605e58",
+                      "on-primary": "#ffffff",
+                      "secondary-fixed": "#eae0e2",
+                      "on-secondary-fixed": "#1f1a1c",
+                      "on-error": "#ffffff",
+                      "primary-container": "#ebe7df",
+                      "secondary-fixed-dim": "#cec4c6",
+                      "on-secondary-container": "#686163",
+                      "tertiary-container": "#fce887",
+                      "primary-fixed-dim": "#cac6bf",
+                      "surface-container-low": "#f6f3ee",
+                      "on-surface-variant": "#484740",
+                      "on-primary-fixed": "#1c1c17",
+                      "pale-gold": "#E9E778",
+                      "tertiary": "#6c5e06",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-fixed": "#211b00",
+                      "inverse-on-surface": "#f3f0eb",
+                      "on-background": "#1c1c19",
+                      "background": "#fcf9f4",
+                      "on-secondary": "#ffffff",
+                      "surface-container-high": "#ebe8e3",
+                      "surface-tint": "#605e58",
+                      "surface-container-lowest": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "surface-dim": "#dcdad5",
+                      "charcoal": "#241F21",
+                      "tertiary-fixed": "#f7e382"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "section-gap": "120px",
+                      "unit": "4px",
+                      "margin-desktop": "80px",
+                      "margin-mobile": "20px",
+                      "container-max": "1440px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["EB Garamond"],
+                      "body-md": ["Hanken Grotesk"],
+                      "button": ["Hanken Grotesk"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "label-sm": ["Hanken Grotesk"],
+                      "display-lg": ["EB Garamond"],
+                      "display-lg-mobile": ["EB Garamond"],
+                      "headline-md": ["EB Garamond"]
+              },
+              "fontSize": {
+                      "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.03em", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
     body {
-      background: var(--bg);
-      min-height: 100vh;
-      overflow-x: hidden;
-    }
-
-    nav {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      padding: 16px 32px;
-      background: rgba(17, 18, 21, 0.8);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border-bottom: 1px solid transparent;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    nav.scrolled {
-      border-bottom-color: var(--border);
-    }
-
-    .nav-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 1.2rem;
-      letter-spacing: -0.02em;
-    }
-
-    .nav-logo svg {
-      width: 28px;
-      height: 28px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--text);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 22px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      transition: all 0.2s;
-      border: none;
-      font-family: inherit;
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--text-secondary);
-      background: rgba(255,255,255,0.04);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      box-shadow: 0 0 30px var(--accent-glow);
-    }
-
-    .btn-large {
-      padding: 14px 32px;
-      font-size: 1rem;
-      border-radius: 10px;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 160px 32px 100px;
-      max-width: 900px;
-      margin: 0 auto;
-      text-align: center;
-      position: relative;
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 40%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 600px;
-      height: 600px;
-      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 6px 14px;
-      border-radius: 100px;
-      background: rgba(124, 92, 252, 0.1);
-      border: 1px solid rgba(124, 92, 252, 0.2);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 500;
-      margin-bottom: 32px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.8rem, 7vw, 5rem);
-      font-weight: 800;
-      letter-spacing: -0.04em;
-      line-height: 1.08;
-      margin-bottom: 20px;
-      position: relative;
-    }
-
-    .hero h1 span {
-      background: linear-gradient(135deg, var(--accent), #a78bfa, #60a5fa);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .hero p {
-      font-size: clamp(1rem, 2vw, 1.2rem);
-      color: var(--text-secondary);
-      max-width: 600px;
-      margin: 0 auto 40px;
-      line-height: 1.7;
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .hero-demo {
-      margin-top: 60px;
-      position: relative;
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    }
-
-    .hero-demo img,
-    .hero-demo video {
-      width: 100%;
-      display: block;
-    }
-
-    .demo-toolbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 14px 20px;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .demo-dots {
-      display: flex;
-      gap: 6px;
-    }
-
-    .demo-dots span {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--text-tertiary);
-    }
-
-    .demo-dots span:nth-child(1) { background: #ef4444; }
-    .demo-dots span:nth-child(2) { background: #eab308; }
-    .demo-dots span:nth-child(3) { background: #22c55e; }
-
-    .demo-url {
-      flex: 1;
-      text-align: left;
-      font-size: 0.8rem;
-      color: var(--text-tertiary);
-      padding: 6px 12px;
-      background: var(--bg);
-      border-radius: 6px;
-    }
-
-    .demo-content {
-      padding: 40px;
-      min-height: 360px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 16px;
-    }
-
-    .demo-prompt {
-      width: 100%;
-      max-width: 520px;
-      padding: 14px 18px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
-      font-size: 0.95rem;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .demo-prompt:focus {
-      border-color: var(--accent);
-    }
-
-    .demo-prompt::placeholder {
-      color: var(--text-tertiary);
-    }
-
-    .demo-result {
-      display: none;
-      width: 100%;
-      max-width: 520px;
-      margin-top: 12px;
-      padding: 20px;
-      border-radius: var(--radius);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      text-align: left;
-      animation: fadeIn 0.4s ease;
-    }
-
-    .demo-result.show {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .demo-result-header {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
-      font-weight: 600;
-      color: var(--success);
-      font-size: 0.85rem;
-    }
-
-    .demo-result-header svg {
-      width: 16px;
-      height: 16px;
-    }
-
-    .demo-result-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .demo-result-card {
-      padding: 16px;
-      border-radius: 8px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-    }
-
-    .demo-result-card .label {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-tertiary);
-      margin-bottom: 6px;
-    }
-
-    .demo-result-card .value {
-      font-size: 0.9rem;
-      color: var(--text);
-    }
-
-    .demo-result-card .swatch {
-      display: inline-block;
-      width: 20px;
-      height: 20px;
-      border-radius: 4px;
-      margin-right: 6px;
-      vertical-align: middle;
-    }
-
-    .typing-indicator {
-      display: none;
-      align-items: center;
-      gap: 4px;
-      margin-top: 12px;
-      padding: 12px 16px;
-      background: var(--bg-card);
-      border-radius: 8px;
-      border: 1px solid var(--border);
-    }
-
-    .typing-indicator.show {
-      display: flex;
-    }
-
-    .typing-indicator span {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--text-tertiary);
-      animation: bounce 1.2s infinite;
-    }
-
-    .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
-    .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
-
-    @keyframes bounce {
-      0%, 60%, 100% { transform: translateY(0); }
-      30% { transform: translateY(-6px); }
-    }
-
-    /* Section */
-    section {
-      padding: 100px 32px;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .section-label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      margin-bottom: 16px;
-    }
-
-    .section-desc {
-      font-size: 1.05rem;
-      color: var(--text-secondary);
-      max-width: 560px;
-      margin-bottom: 50px;
-      line-height: 1.7;
-    }
-
-    /* Features */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 20px;
-    }
-
-    .feature-card {
-      padding: 32px;
-      border-radius: var(--radius);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      transition: border-color 0.3s, transform 0.3s;
-    }
-
-    .feature-card:hover {
-      border-color: rgba(124, 92, 252, 0.3);
-      transform: translateY(-2px);
-    }
-
-    .feature-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: rgba(124, 92, 252, 0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-    }
-
-    .feature-icon svg {
-      width: 22px;
-      height: 22px;
-      color: var(--accent);
-    }
-
-    .feature-card h3 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .feature-card p {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    /* How it works */
-    .steps {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 24px;
-      counter-reset: step;
-    }
-
-    .step {
-      counter-increment: step;
-      padding: 32px;
-      border-radius: var(--radius);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      position: relative;
-    }
-
-    .step::before {
-      content: counter(step);
-      position: absolute;
-      top: 24px;
-      right: 24px;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: rgba(124, 92, 252, 0.1);
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      font-size: 0.85rem;
-    }
-
-    .step h3 {
-      font-size: 1.1rem;
-      font-weight: 600;
-      margin-bottom: 10px;
-      max-width: 80%;
-    }
-
-    .step p {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    /* CTA */
-    .cta-section {
-      text-align: center;
-      padding: 100px 32px;
-      position: relative;
-    }
-
-    .cta-section::before {
-      content: '';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 500px;
-      height: 500px;
-      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .cta-section h2 {
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      margin-bottom: 16px;
-      position: relative;
-    }
-
-    .cta-section p {
-      color: var(--text-secondary);
-      margin-bottom: 32px;
-      position: relative;
-    }
-
-    .cta-section .btn {
-      position: relative;
-    }
-
-    /* Footer */
-    footer {
-      padding: 40px 32px;
-      border-top: 1px solid var(--border);
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-
-    footer p {
-      font-size: 0.85rem;
-      color: var(--text-tertiary);
-    }
-
-    footer .social {
-      display: flex;
-      gap: 16px;
-    }
-
-    footer .social a {
-      color: var(--text-tertiary);
-      text-decoration: none;
-      font-size: 0.85rem;
-      transition: color 0.2s;
-    }
-
-    footer .social a:hover {
-      color: var(--text-secondary);
-    }
-
-    /* MCP config code block */
-    .code-block {
-      margin-top: 12px;
-      padding: 16px;
-      border-radius: 8px;
-      background: #0d0e12;
-      border: 1px solid var(--border);
-      font-family: 'JetBrains Mono', 'Fira Code', monospace;
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      overflow-x: auto;
-      text-align: left;
-    }
-    .code-block .key { color: #7c5cfc; }
-    .code-block .string { color: #34d399; }
-    .code-block .comment { color: #5c5f6e; }
-
-    .showcase-frame {
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      background: var(--bg-elevated);
-      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
-    }
-
-    .showcase-frame .toolbar {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 20px;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .showcase-frame .dots {
-      display: flex;
-      gap: 6px;
-    }
-
-    .showcase-frame .dots span {
-      width: 10px; height: 10px;
-      border-radius: 50%;
-      background: var(--text-tertiary);
-    }
-
-    .showcase-frame .dots span:nth-child(1) { background: #ef4444; }
-    .showcase-frame .dots span:nth-child(2) { background: #eab308; }
-    .showcase-frame .dots span:nth-child(3) { background: #22c55e; }
-
-    .showcase-frame .url-bar {
-      flex: 1;
-      font-size: 0.8rem;
-      color: var(--text-tertiary);
-      padding: 6px 12px;
-      background: var(--bg);
-      border-radius: 6px;
-      text-align: left;
-    }
-
-    .showcase-scroll {
-      max-height: 560px;
-      overflow-y: auto;
-      position: relative;
-    }
-
-    .showcase-scroll::-webkit-scrollbar {
-      width: 4px;
-    }
-
-    .showcase-scroll::-webkit-scrollbar-track {
-      background: transparent;
-    }
-
-    .showcase-scroll::-webkit-scrollbar-thumb {
-      background: var(--border);
-      border-radius: 4px;
-    }
-
-    .showcase-scroll img {
-      width: 100%;
-      display: block;
-    }
-
-    .showcase-overlay {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 80px;
-      background: linear-gradient(transparent, var(--bg-elevated));
-      pointer-events: none;
-    }
-
-    .showcase-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 12px;
-      border-radius: 100px;
-      background: rgba(52, 211, 153, 0.1);
-      border: 1px solid rgba(52, 211, 153, 0.2);
-      color: var(--success);
-      font-size: 0.75rem;
-      font-weight: 500;
-    }
-
-    .tab-btn {
-      padding: 8px 18px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.2s;
-    }
-
-    .tab-btn:hover {
-      border-color: var(--text-secondary);
-      color: var(--text);
-    }
-
-    .tab-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-
-    @media (max-width: 640px) {
-      nav { padding: 12px 16px; }
-      .nav-links { display: none; }
-      .hero { padding: 120px 16px 60px; }
-      section { padding: 60px 16px; }
-      .demo-content { padding: 20px; min-height: 220px; }
-      .demo-result-grid { grid-template-columns: 1fr; }
-      footer { flex-direction: column; text-align: center; }
+      min-height: max(884px, 100dvh);
     }
   </style>
-</head>
-<body>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-secondary/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-8 max-w-container-max mx-auto">
+<button class="scale-100 active:scale-95 transition-transform duration-400 text-on-surface">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+<a class="font-headline-lg text-headline-lg text-on-surface tracking-widest" href="index.html">FLOEMA</a>
 
-<nav id="navbar">
-  <a href="#" class="nav-logo">
-    <svg viewBox="0 0 28 28" fill="none">
-      <rect x="2" y="2" width="24" height="24" rx="6" stroke="currentColor" stroke-width="1.5"/>
-      <path d="M9 14l3 3 7-7" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>
-    Joya
-  </a>
-  <ul class="nav-links">
-    <li><a href="#showcase">Showcase</a></li>
-    <li><a href="#features">Features</a></li>
-    <li><a href="#demo">Demo</a></li>
-    <li><a href="#docs">Docs</a></li>
-  </ul>
-  <div class="nav-actions">
-    <a href="https://github.com/sofinavamuel/joya" class="btn btn-outline" target="_blank">GitHub</a>
-    <a href="#demo" class="btn btn-primary">Try Demo</a>
-  </div>
+  <nav class="hidden md:flex gap-8">
+    <a class="font-button text-button uppercase tracking-[0.2em] text-on-surface border-b border-on-surface pb-1 hover:text-primary transition-colors duration-400" href="catalogo.html">Collections</a>
+    <a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400" href="historia.html">Craftsmanship</a>
+    <a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400" href="historia.html">Story</a>
 </nav>
-
-<section class="hero">
-  <div class="hero-badge">
-    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-      <circle cx="7" cy="7" r="3" fill="currentColor"/>
-      <circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2" opacity="0.4"/>
-    </svg>
-    Powered by Google Stitch MCP
-  </div>
-  <h1>Design with AI.<br>Ship with <span>Joya</span>.</h1>
-  <p>Turn natural language into production-ready UI designs. Connect your code editor via MCP and build pixel-perfect interfaces at the speed of AI.</p>
-  <div class="hero-actions">
-    <a href="#demo" class="btn btn-primary btn-large">Try the Demo</a>
-    <a href="https://stitch.withgoogle.com" class="btn btn-outline btn-large" target="_blank">Open Stitch →</a>
-  </div>
-
-  <div class="hero-demo" id="demo">
-    <div class="demo-toolbar">
-      <div class="demo-dots">
-        <span></span><span></span><span></span>
-      </div>
-      <div class="demo-url">stitch.withgoogle.com — Joya</div>
-    </div>
-    <div class="demo-content">
-      <p style="font-size:0.85rem;color:var(--text-tertiary);margin-bottom:4px;align-self:flex-start;">
-        Describe your UI
-      </p>
-      <input
-        class="demo-prompt"
-        id="demoInput"
-        placeholder='e.g. "Dark landing page with hero, features grid, and pricing"'
-        autocomplete="off"
-      >
-      <div class="typing-indicator" id="typingIndicator">
-        <span></span><span></span><span></span>
-        <span style="font-size:0.8rem;margin-left:8px;color:var(--text-tertiary);animation:none;width:auto;background:none;">
-          Generating design...
-        </span>
-      </div>
-      <div class="demo-result" id="demoResult">
-        <div class="demo-result-header">
-          <svg viewBox="0 0 16 16" fill="none">
-            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
-            <path d="M5 8l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          Design System Generated
-        </div>
-        <div class="demo-result-grid">
-          <div class="demo-result-card">
-            <div class="label">Color Palette</div>
-            <div class="value">
-              <span class="swatch" style="background:#7c5cfc"></span>Accent
-              <span class="swatch" style="background:#111215;border:1px solid #333;margin-left:8px"></span>Bg
-              <span class="swatch" style="background:#f0f0f2;margin-left:8px"></span>Text
-            </div>
-          </div>
-          <div class="demo-result-card">
-            <div class="label">Typography</div>
-            <div class="value">Inter — 4 weight scale</div>
-          </div>
-          <div class="demo-result-card">
-            <div class="label">Spacing</div>
-            <div class="value">8px base unit, 4-step scale</div>
-          </div>
-          <div class="demo-result-card">
-            <div class="label">Components</div>
-            <div class="value">Button, Card, Nav, Grid, Form</div>
-          </div>
-        </div>
-        <div style="margin-top:16px;border-top:1px solid var(--border);padding-top:12px;font-size:0.8rem;color:var(--text-tertiary);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;">
-          <span>✨ Ready for MCP export</span>
-          <span style="color:var(--accent);">DESIGN.md · HTML/CSS · Figma</span>
-        </div>
-      </div>
-    </div>
-  </div>
+<button class="scale-100 active:scale-95 transition-transform duration-400 text-on-surface">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Jewelry" class="w-full h-full object-cover opacity-90 scale-105" data-alt="A high-end, close-up photograph of a sculptural gold ring resting on a smooth, weathered limestone rock. The lighting is soft and golden, characteristic of a late afternoon sun casting long, gentle shadows. The composition is minimalist and editorial, with a palette of warm beiges, cream, and deep gold. The mood is tranquil and sophisticated, emphasizing the tactile quality of the artisanal metalwork." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWLJCMndhme8Qccjpy3WIlQ0oIYgGRB4_jNa6Sbpmg1Uhg1D-dhmrhCeQQb-fBDqVU9p2KoHzxFFUSvk-CNFtlDLikkxCjd09mWfTLpy8OHPY6d8m5sF_4pjAM33BBfvxo0-5Pt0EU_9_BXFzetxykEfKiazofWkMEmJEWLieQq-PHKx__X2sc5R9eCz95Xx1RDuLXIAk96Xw019Lh9p2tsG1Q5SEtwr2oxEBeX31uHYwseeCPw2t7KrHTz78-v9SWDMdsUwCPPPY"/>
+</div>
+<div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-6">Series 01: Elements</p>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-charcoal mb-12 leading-tight">
+                        Articulating the <br/>
+<span class="italic">unspoken</span> elegance <br/>
+                        of form.
+                    </h1>
+<a class="inline-block font-button text-button uppercase tracking-widest border-b border-charcoal pb-2 hover:text-primary hover:border-primary transition-all duration-400" href="#">
+                        Explore the Collection
+                    </a>
+</div>
+</div>
 </section>
-
-<section id="features">
-  <p class="section-label">Features</p>
-  <h2 class="section-title">From idea to interface<br>in seconds</h2>
-  <p class="section-desc">Skip the wireframes. Describe what you want and let AI generate a complete, production-ready UI with a consistent design system.</p>
-
-  <div class="features-grid">
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v18M3 12h18"/>
-        </svg>
-      </div>
-      <h3>Text to UI</h3>
-      <p>Describe your interface in natural language. Stitch generates a complete, styled design with proper layout, typography, and color relationships.</p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="3" width="18" height="18" rx="4"/>
-          <circle cx="8.5" cy="8.5" r="1.5"/>
-          <path d="M21 15l-5-5L5 21"/>
-        </svg>
-      </div>
-      <h3>Image to UI</h3>
-      <p>Upload a sketch, screenshot, or wireframe. Stitch interprets the visual structure and generates a polished, production-ready digital UI.</p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
-          <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
-          <line x1="12" y1="19" x2="12" y2="23"/>
-          <line x1="8" y1="23" x2="16" y2="23"/>
-        </svg>
-      </div>
-      <h3>Voice Design</h3>
-      <p>Speak directly to the canvas. Get real-time design critiques, generate new screens, and make live updates — all with your voice.</p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-        </svg>
-      </div>
-      <h3>Design System</h3>
-      <p>Every generation produces a consistent design system with color tokens, typography scales, spacing rules, and component patterns.</p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="16 3 21 3 21 8"/>
-          <line x1="4" y1="20" x2="21" y2="3"/>
-          <polyline points="21 16 21 21 16 21"/>
-          <line x1="15" y1="15" x2="21" y2="21"/>
-          <line x1="4" y1="4" x2="9" y2="9"/>
-        </svg>
-      </div>
-      <h3>MCP Integration</h3>
-      <p>Connect to any code editor via the Model Context Protocol. Generate, export, and implement designs directly from your IDE.</p>
-    </div>
-
-    <div class="feature-card">
-      <div class="feature-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
-          <polyline points="22 6 12 13 2 6"/>
-        </svg>
-      </div>
-      <h3>Figma Export</h3>
-      <p>Paste your designs directly into Figma with named layers, auto-layout components, and grouped elements for further refinement.</p>
-    </div>
-  </div>
+<!-- Featured Collections (Bento Style) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-20 text-center">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Curated Series</h2>
+<div class="h-px w-20 bg-secondary/20 mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Item -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="overflow-hidden mb-6 aspect-[16/9] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist architectural shot of silver necklaces draped over a geometric ceramic pedestal. The background is a clean white plaster wall with subtle shadows from an unseen window. The image uses a high-key light-mode aesthetic with cool tones and crisp edges, reflecting a modern artisanal design philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe57VZZXPbbMy4aHwF0n4e76P9imZpvSyrWXqpabM4NaFel6AOTKqdGZ4LOamElNfuqhSr3vcPvUqAwFStAGC_7jPwPAeXE9s2X_jJ-fGfO2DJ6oyZtwtWnOm-D97MDdqCNLctXnQlzC9q9SfDGhQvAHNB0LDjR0-mkWBrN1BHEbFGgVQmX89OL8VeHY_fs4fll13NzMlyDFuNhkYN7KVPdvzbLl3F6TFxGEepB6qtjUnBi_Y6bsI6Tm56Ci4XUejvHfYfSG3hNZo"/>
+</div>
+<div class="flex justify-between items-baseline">
+<h3 class="font-headline-md text-headline-md">The Monolith Collection</h3>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary/60">New Release</span>
+</div>
+</div>
+<!-- Small Items -->
+<div class="md:col-span-4 space-y-gutter">
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-4 aspect-square bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close-up detail of artisanal gold earrings with a raw, hammered texture. The jewelry sits on a textured linen fabric that enhances the tactile minimalist vibe. The color palette consists of soft neutrals, sand, and warm gold. The lighting is diffused and natural, highlighting the hand-crafted imperfections of the metal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNOKKMcUdaJWd_tlX3jQF0kp_3wmbXmF_J6l4IHsuZxOLWie405MRdOwX2yawhp6e4RYsKmJbhNdfi0eMGWw3p34FDc4p287SKdhsyfGDTrXgD3EmEMkbdr5n5sOciQ7ttpO3LO8YP6CS3n11vv6n-3bMG_qr5RtC0fnHLPQqk01m-5ZkOr1LjoXQJCZbpyIJGbUR8ZKcHWnZvx94bSwYjKyEnnDGxoaLyX530b-U7ttH9bjdpJduZY9rQEVwshgz4RzvvVMWPCSI"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-[20px]">Orbital Studs</h3>
+<p class="font-body-md text-body-md text-secondary mt-1">From $320</p>
+</div>
+<div class="group cursor-pointer">
+<div class="overflow-hidden mb-4 aspect-square bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A delicate silver chain bracelet captured in a minimalist style, laid out linearly across a dark charcoal slate surface. The contrast between the bright silver and the dark stone creates a sophisticated editorial look. The lighting is sharp, creating clear specular highlights on the jewelry links." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC87kGb1bgx8rluSPUOzzEKK7Hrz2uuRpZqu6bc5pd6J_FqnOM8zOxoJAT3jc9BmPHzNlh7QNUDGFqVYbs-uNeYNnqLVkTEuT2S8_Efpal9zEWKeBdMnnSqwQR3fcc59e9pPLRlVbpNTEE24B7eIibA3RaiWirC0bcraL9pb9NKRx8unWCjO8u5pcf_7pn6xyFK0gbm1BpUa7YFyvAod-ECCx6R9QIO3JS9baDd8tJOYLgyzz0i_5reWci3s35y5prk4kE4LyYnpEk"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-[20px]">Linear Linkage</h3>
+<p class="font-body-md text-body-md text-secondary mt-1">From $450</p>
+</div>
+</div>
+</div>
 </section>
-
-<section id="how">
-  <p class="section-label">How it works</p>
-  <h2 class="section-title">Design in 3 steps</h2>
-  <p class="section-desc">From natural language to deployed UI — no design tools required.</p>
-
-  <div class="steps">
-    <div class="step">
-      <h3>Describe your vision</h3>
-      <p>Tell Stitch what you want in plain English. Include the purpose, platform, colors, layout, and key components. The AI understands intent, not just keywords.</p>
-    </div>
-    <div class="step">
-      <h3>Iterate with AI</h3>
-      <p>Generate multiple design variants, refine with follow-up prompts, and use voice commands for real-time critiques. The design agent tracks your entire project context.</p>
-    </div>
-    <div class="step">
-      <h3>Export & ship</h3>
-      <p>Export as HTML/CSS, paste into Figma, or connect via MCP to your code editor. The DESIGN.md file lets any AI coding agent implement pixel-perfect code.</p>
-    </div>
-  </div>
+<!-- Brand Story Section -->
+<section class="bg-linen py-section-gap">
+<div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row items-center gap-16 md:gap-32">
+<div class="w-full md:w-1/2">
+<div class="relative">
+<img class="w-full aspect-[4/5] object-cover" data-alt="An artist's hands working with jewelry tools in a sun-drenched workshop. Tiny gold particles are visible on a wooden workbench filled with traditional hand tools. The atmosphere is quiet and focused, suggesting a deep commitment to manual craftsmanship and slow fashion. The lighting is warm and hazy, creating a dreamlike quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBigTc4J63UpGCMVZEekkWkDB_LCb3MDK6KiaaHMLCCOfGP-4BjecSjBjo6Be31FkyneqLvqDUIXo2PNgGjMFTXFED3lF_fEYDnN7MwpVgzFhNKsBY2ZiCRGhXMFjvmO5IW4EccLyG3MJAecSwQX5oUs_Biy5owQKqvAdLBk9J7gnNgLSU147N8TA36RflxO3mM4cmtHGUenBEZEKG0O1FUH-Ar58QjfMoegtdQ76z2hRug8IZQaZbbR_Q-9XLKZeACM0CW8vhirQU"/>
+<div class="absolute -bottom-10 -right-10 hidden md:block bg-surface p-12 max-w-xs border border-secondary/5">
+<p class="font-headline-md text-headline-md text-[20px] italic leading-relaxed">
+                                    "We believe jewelry should feel like an extension of the soul."
+                                </p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<h2 class="font-display-lg text-[48px] text-charcoal mb-8">Our Philosophy</h2>
+<p class="font-body-lg text-body-lg text-primary mb-6 leading-relaxed">
+                            At FLOEMA, we reject the noise of fast fashion. Our pieces are conceived in silence and brought to life through the slow, rhythmic dance of hammer and fire. Each curve is intentional; each imperfection is a signature of the human hand.
+                        </p>
+<p class="font-body-lg text-body-lg text-primary mb-12 leading-relaxed">
+                            We source our materials from mines that respect the earth as much as we respect the art. This is artisanal minimalism — a quiet rebellion against the transient.
+                        </p>
+<a class="font-button text-button uppercase tracking-widest text-on-surface group inline-flex items-center gap-4" href="#">
+                            The Full Story
+                            <span class="material-symbols-outlined transition-transform duration-400 group-hover:translate-x-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
 </section>
-
-<section id="showcase">
-  <p class="section-label">Real Designs</p>
-  <h2 class="section-title">Luxe Jewelry Boutique</h2>
-  <p class="section-desc">4 screens generated by Stitch for "Luxe Jewelry Boutique" — a complete brand experience with consistent design system across all pages. All fetched via the Stitch MCP server.</p>
-
-  <div style="display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap;" id="showcaseTabs">
-    <button class="tab-btn active" data-screen="inicio">Inicio</button>
-    <button class="tab-btn" data-screen="catalogo">Catálogo</button>
-    <button class="tab-btn" data-screen="detalle">Detalle Producto</button>
-    <button class="tab-btn" data-screen="historia">Nuestra Historia</button>
-  </div>
-
-  <div class="showcase-frame" id="showcaseFrame">
-    <div class="toolbar">
-      <div class="dots">
-        <span></span><span></span><span></span>
-      </div>
-      <div class="url-bar" id="showcaseUrl">FLOEMA — Inicio</div>
-      <span class="showcase-badge">Live from Stitch</span>
-    </div>
-    <div class="showcase-scroll">
-      <img id="showcaseImg" src="exports/screens/inicio-joyeria.png" alt="FLOEMA design preview">
-      <div class="showcase-overlay"></div>
-    </div>
-  </div>
-
-  <div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
-    <div style="display:flex;gap:20px;flex-wrap:wrap;" id="showcaseMeta">
-      <div><span style="color:var(--text-tertiary);font-size:0.8rem;">Project</span><br><span style="font-weight:600;">Luxe Jewelry Boutique</span></div>
-      <div><span style="color:var(--text-tertiary);font-size:0.8rem;">Screen</span><br><span style="font-weight:600;" id="metaScreen">Inicio</span></div>
-      <div><span style="color:var(--text-tertiary);font-size:0.8rem;">Tech</span><br><span style="font-weight:600;">Tailwind CSS</span></div>
-      <div><span style="color:var(--text-tertiary);font-size:0.8rem;">Fonts</span><br><span style="font-weight:600;">EB Garamond + Hanken Grotesk</span></div>
-    </div>
-    <a id="showcaseLink" href="exports/screens/inicio-joyeria.html" class="btn btn-primary" target="_blank">View Full Page →</a>
-  </div>
+<!-- Sustainability Highlight (Visual Card) -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="bg-surface-container-high rounded-lg overflow-hidden flex flex-col md:flex-row items-stretch min-h-[500px]">
+<div class="w-full md:w-2/5 p-12 md:p-20 flex flex-col justify-center">
+<h2 class="font-headline-lg text-headline-lg text-charcoal mb-6">Conscious Origin</h2>
+<p class="font-body-md text-body-md text-secondary-container text-on-secondary-container mb-8">
+                        100% Recycled Precious Metals. <br/>
+                        Conflict-Free Stones. <br/>
+                        Compostable Packaging.
+                    </p>
+<div class="mt-auto">
+<button class="px-8 py-3 border border-charcoal font-button text-button uppercase tracking-widest hover:bg-charcoal hover:text-surface transition-all duration-400">
+                            Our Impact Report
+                        </button>
+</div>
+</div>
+<div class="w-full md:w-3/5 relative">
+<img class="w-full h-full object-cover" data-alt="A serene landscape of rolling hills and a mist-covered forest, representing a commitment to environmental preservation. The image is stylized with a soft, ethereal glow and a muted color palette of greens and greys. It evokes a sense of responsibility and harmony with nature, aligning with the brand's sustainability values." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBfeLKb98LNeUcY7qq_Jimt0w2Gk1qCPLIIwkvSK5WE8bD4QBgg30Qih87nzxbtdIqMuGdKxr0dVYiXpK9_YGUBasWdGUABN4_sWoq4SHomAPOi6OS6M4RnuPWYsEqvetkeiIKDKygg9gsMwnKDrLRwYn80XHCcPdMYWZ5rNyY6plzALDJ6S0sqAcuv4aMF88ZoK1ecK7ZeUND4JeBgMpr4nkdBs01f0QQ1scQipablZUubxCxZkjOBL2kgbRFaG9K6LG_HHayGI4"/>
+<div class="absolute inset-0 bg-charcoal/10"></div>
+</div>
+</div>
 </section>
-
-<section id="docs">
-  <p class="section-label">Get started</p>
-  <h2 class="section-title">Connect Joya with Stitch</h2>
-  <p class="section-desc">Add the Stitch MCP server to your opencode configuration and start designing from your terminal.</p>
-
-  <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:32px;">
-    <p style="font-weight:600;margin-bottom:16px;">opencode.json</p>
-    <div class="code-block">
-{<br>
-  <span class="key">"mcp"</span>: {<br>
-    <span class="key">"stitch"</span>: {<br>
-      <span class="key">"type"</span>: <span class="string">"remote"</span>,<br>
-      <span class="key">"url"</span>: <span class="string">"https://stitch.googleapis.com/mcp"</span>,<br>
-      <span class="key">"enabled"</span>: <span class="string">true</span>,<br>
-      <span class="key">"headers"</span>: {<br>
-        <span class="key">"X-Goog-Api-Key"</span>: <span class="string">"${STITCH_API_KEY}"</span><br>
-      }<br>
-    }<br>
-  }<br>
-}
-    </div>
-    <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;">
-      <a href="https://stitch.withgoogle.com/docs/mcp/setup/" class="btn btn-primary" target="_blank">Read the Docs</a>
-      <a href="https://github.com/sofinavamuel/joya" class="btn btn-outline" target="_blank">View on GitHub</a>
-    </div>
-  </div>
+<!-- Newsletter / CTA -->
+<section class="pb-section-gap px-margin-mobile text-center">
+<div class="max-w-2xl mx-auto">
+<span class="material-symbols-outlined text-primary text-[48px] mb-8">mail</span>
+<h2 class="font-display-lg text-[40px] text-charcoal mb-6">Join the Circle</h2>
+<p class="font-body-md text-body-md text-secondary mb-12">
+                    Receive intimate invitations to collection launches and stories from the atelier.
+                </p>
+<form class="flex flex-col md:flex-row gap-4 items-end">
+<div class="flex-grow w-full">
+<input class="w-full bg-transparent border-0 border-b border-charcoal py-4 font-label-sm text-label-sm focus:ring-0 focus:border-primary placeholder:text-secondary/40" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+</div>
+<button class="w-full md:w-auto font-button text-button uppercase tracking-widest bg-charcoal text-surface px-12 py-4 hover:bg-primary transition-all duration-400" type="submit">
+                        Subscribe
+                    </button>
+</form>
+</div>
 </section>
-
-<section class="cta-section">
-  <h2>Start vibe designing today</h2>
-  <p>Free. No install. Just a Google account.</p>
-  <a href="https://stitch.withgoogle.com" class="btn btn-primary btn-large" target="_blank">
-    Open Stitch →
-  </a>
-</section>
-
-<footer>
-  <p>© 2026 Joya. Built with Stitch by Google.</p>
-  <div class="social">
-    <a href="https://github.com/sofinavamuel/joya" target="_blank">GitHub</a>
-    <a href="https://stitch.withgoogle.com" target="_blank">Stitch</a>
-    <a href="https://stitch.withgoogle.com/docs" target="_blank">Docs</a>
-  </div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-secondary/10 w-full">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto gap-12">
+<div class="flex flex-col gap-6">
+<span class="font-headline-md text-headline-md text-on-surface tracking-widest">FLOEMA</span>
+<p class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant max-w-[200px]">
+                    Artisanal Minimalism. <br/> 
+                    Crafted in small batches.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-x-20 gap-y-8">
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface font-bold">Discover</h4>
+<nav class="flex flex-col gap-3">
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="catalogo.html">Collections</a>
+  <a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="historia.html">Our Story</a>
+  <a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="historia.html">Craftsmanship</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface font-bold">Service</h4>
+<nav class="flex flex-col gap-3">
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Shipping &amp; Returns</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">Contact</a>
+</nav>
+</div>
+</div>
+<div class="md:text-right flex flex-col gap-4">
+<div class="flex md:justify-end gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+</div>
+<p class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant">© 2024 FLOEMA. ARTISANAL MINIMALISM.</p>
+</div>
+</div>
 </footer>
-
-<script>
-  const navbar = document.getElementById('navbar');
-  const demoInput = document.getElementById('demoInput');
-  const demoResult = document.getElementById('demoResult');
-  const typingIndicator = document.getElementById('typingIndicator');
-
-  window.addEventListener('scroll', () => {
-    navbar.classList.toggle('scrolled', window.scrollY > 20);
-  });
-
-  demoInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' && demoInput.value.trim()) {
-      e.preventDefault();
-      demoResult.classList.remove('show');
-      typingIndicator.classList.add('show');
-      const value = demoInput.value.trim();
-      setTimeout(() => {
-        typingIndicator.classList.remove('show');
-        demoResult.classList.add('show');
-      }, 1500 + Math.random() * 1000);
-    }
-  });
-
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', (e) => {
-      e.preventDefault();
-      const target = document.querySelector(anchor.getAttribute('href'));
-      if (target) target.scrollIntoView({ behavior: 'smooth' });
-    });
-  });
-
-  const screens = {
-    inicio: { url: 'FLOEMA — Inicio', meta: 'Inicio', img: 'exports/screens/inicio-joyeria.png', link: 'exports/screens/inicio-joyeria.html' },
-    catalogo: { url: 'FLOEMA — Colecciones', meta: 'Catálogo', img: 'exports/screens/catalogo-joyeria.png', link: 'exports/screens/catalogo-joyeria.html' },
-    detalle: { url: 'FLOEMA — Aurelia Sculpted Band', meta: 'Detalle de Producto', img: 'exports/screens/detalle-producto-joyeria.png', link: 'exports/screens/detalle-producto-joyeria.html' },
-    historia: { url: 'FLOEMA — Nuestra Historia', meta: 'Nuestra Historia', img: 'exports/screens/nuestra-historia-joyeria.png', link: 'exports/screens/nuestra-historia-joyeria.html' },
-  };
-
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const key = btn.dataset.screen;
-      const s = screens[key];
-      document.getElementById('showcaseUrl').textContent = s.url;
-      document.getElementById('showcaseImg').src = s.img;
-      document.getElementById('metaScreen').textContent = s.meta;
-      document.getElementById('showcaseLink').href = s.link;
-    });
-  });
-</script>
-
-</body>
-</html>
+</body></html>
