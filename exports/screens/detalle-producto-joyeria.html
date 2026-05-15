@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error": "#ba1a1a",
+                    "surface-container": "#f0ede8",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#524700",
+                    "inverse-surface": "#31302d",
+                    "secondary": "#645d5f",
+                    "surface-variant": "#e5e2dd",
+                    "on-surface": "#1c1c19",
+                    "secondary-container": "#e7dde0",
+                    "surface": "#fcf9f4",
+                    "surface-container-highest": "#e5e2dd",
+                    "surface-bright": "#fcf9f4",
+                    "outline": "#79776f",
+                    "tertiary-fixed-dim": "#dac769",
+                    "inverse-primary": "#cac6bf",
+                    "primary-fixed": "#e6e2da",
+                    "on-tertiary-container": "#766712",
+                    "linen": "#F2EFEA",
+                    "outline-variant": "#cac6bd",
+                    "on-secondary-fixed-variant": "#4b4547",
+                    "on-primary-fixed-variant": "#484741",
+                    "on-primary-container": "#696761",
+                    "deep-forest": "#042D2B",
+                    "primary": "#605e58",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#eae0e2",
+                    "on-secondary-fixed": "#1f1a1c",
+                    "on-error": "#ffffff",
+                    "primary-container": "#ebe7df",
+                    "secondary-fixed-dim": "#cec4c6",
+                    "on-secondary-container": "#686163",
+                    "tertiary-container": "#fce887",
+                    "primary-fixed-dim": "#cac6bf",
+                    "surface-container-low": "#f6f3ee",
+                    "on-surface-variant": "#484740",
+                    "on-primary-fixed": "#1c1c17",
+                    "pale-gold": "#E9E778",
+                    "tertiary": "#6c5e06",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#211b00",
+                    "inverse-on-surface": "#f3f0eb",
+                    "on-background": "#1c1c19",
+                    "background": "#fcf9f4",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#ebe8e3",
+                    "surface-tint": "#605e58",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcdad5",
+                    "charcoal": "#241F21",
+                    "tertiary-fixed": "#f7e382"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "section-gap": "120px",
+                    "unit": "4px",
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1440px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["EB Garamond"],
+                    "body-md": ["Hanken Grotesk"],
+                    "button": ["Hanken Grotesk"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Hanken Grotesk"],
+                    "display-lg": ["EB Garamond"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "headline-md": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.05em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.03em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface border-b border-secondary/10">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-8 max-w-container-max mx-auto">
+<div class="flex items-center gap-8">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform duration-400">menu</span>
+<div class="hidden md:flex gap-12">
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface border-b border-on-surface pb-1 hover:text-primary transition-colors duration-400" href="#">COLLECTIONS</a>
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">CRAFTSMANSHIP</a>
+</div>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-widest cursor-pointer">FLOEMA</h1>
+<div class="flex items-center gap-8">
+<div class="hidden md:flex gap-12">
+<a class="font-button text-button uppercase tracking-[0.2em] text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">OUR STORY</a>
+</div>
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform duration-400">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section: Detailed Imagery -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-8 aspect-[4/5] overflow-hidden relative">
+<img alt="Detailed product shot" class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 hover:scale-105" data-alt="A highly detailed, macro close-up of a handcrafted 18k gold ring featuring organic, molten textures. The ring is set against a soft, cream-colored linen background, illuminated by natural, diffused sunlight that highlights the tactile craftsmanship. The scene evokes a sense of artisanal luxury and quiet confidence, using a palette of warm golds and neutral earth tones. The focus is sharp on the metal's grain, emphasizing the physical work behind the piece." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjWUmhbW5rGRxynSGcBvgOte1ZGEATEf_e3Y0iuNE5pEBdiqH4IWslaozaJCw3fbzpBaNw7OsWLVV1aqOkC96oh0kFJNxryRQeiXzmxgVVSIiGPcOh7D0It1CwWLOk27kU1LwlfeiHsKV5mzFINYYhJ9InWwNKB8-aip5k5LZPFxerltRElMEJ7vaPXnuVCkx279U7-ng8atVcxw8qc6FHPHHtZ5wFO0Q2G2kIljK0Reb_wNnXQOfhR--nFuPIWBMhzdy1O5DNlug"/>
+</div>
+<div class="md:col-span-4 hidden md:flex flex-col gap-gutter">
+<div class="aspect-square overflow-hidden bg-primary-container/30">
+<img alt="Material detail" class="w-full h-full object-cover" data-alt="A macro photograph of raw 18k gold grains and recycled silver elements scattered on a textured charcoal surface. The lighting is low-key and dramatic, casting soft shadows that define the metallic shapes. This image emphasizes the purity of materials and the sustainable sourcing behind the jewelry collection. The aesthetic is minimalist and high-end, focusing on texture and material honesty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvU8q_YA2KYb-kxAIhfof7v_7LuC3CrrM4sExQy86lRiW_UW5vA7d8LxvEu2q4Jaort_eZThda0wojX07GgRwK8f7rPK44mnfaP3ycpzvLpNlYIRqBgirfyYgvEgMzOFI9TqA9iHow7EeLs788D-8aUHH1wOq7ySw0Rigql8UVU2desVccs4Y7DsYOWoM2uEGhQPkWAbdV2lNQ_ZoZRsJoi0ulXLbZzdRCYA_gFhvVDBi0rVXqKi7q7Wv1vVg9fDeDfP5fFIQVkQM"/>
+</div>
+<div class="aspect-square overflow-hidden bg-primary-container/30">
+<img alt="Worn detail" class="w-full h-full object-cover" data-alt="A lifestyle close-up showing a hand with a minimalist gold ring, resting elegantly on a weathered stone surface. The lighting is warm and late-afternoon, creating a serene and timeless mood. The focus is on the interplay between the refined jewelry and the raw, tactile texture of the natural stone. The overall composition is editorial and artistic, maintaining a high-fashion, minimalist visual language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3gBudtrHyqL3kABufTDA518M-cuYL7SJjFMLWjtvWYg4LPL2vQe51KMEN7MVwi5Wt_YDhmdbG5RiSU_NMiR1sIYHiGlPnnhv0E2gCPw21Ldrd-N4KvJgvZdLQieiHdOxB5bS7_pmiRXdjUP65kBYOdlWf2BbIBm-bTO4aPkdR068KmWwzGQRo5jkMOLvbi5HyB5LjFWsx0sC4sJ-K-HJnsDxcoW3tis1Xib5u1KMqZlYzSNH1wAh6OZGKP1fiK4dfHEgHyQDf8Ac"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Information -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="max-w-2xl mx-auto text-center">
+<p class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4">Core Collection</p>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8">Aurelia Sculpted Band</h2>
+<div class="h-px w-12 bg-on-surface/20 mx-auto mb-12"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                    Inspired by the fluid movement of molten metal, the Aurelia Band is meticulously hand-cast in our atelier. A testament to artisanal minimalism, each piece carries unique surface textures that capture light with every gesture.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-8 mb-16">
+<div class="text-left border-b border-on-surface/10 pb-2 w-full md:w-auto">
+<span class="font-label-sm text-label-sm uppercase text-secondary/60">Material</span>
+<p class="font-body-md text-body-md mt-1">18k Recycled Gold</p>
+</div>
+<div class="text-left border-b border-on-surface/10 pb-2 w-full md:w-auto">
+<span class="font-label-sm text-label-sm uppercase text-secondary/60">Origin</span>
+<p class="font-body-md text-body-md mt-1">Florence, Italy</p>
+</div>
+<div class="text-left border-b border-on-surface/10 pb-2 w-full md:w-auto">
+<span class="font-label-sm text-label-sm uppercase text-secondary/60">Price</span>
+<p class="font-body-md text-body-md mt-1">€1,250.00</p>
+</div>
+</div>
+<button class="w-full md:w-80 h-14 border border-on-surface font-button text-button uppercase tracking-widest hover:bg-on-surface hover:text-surface transition-all duration-400 ease-in-out active:scale-95">
+                    Add to Bag
+                </button>
+</div>
+</section>
+<!-- Accordion Details -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<div class="max-w-4xl mx-auto border-t border-secondary/10">
+<!-- Craftsmanship Details -->
+<div class="py-12 border-b border-secondary/10 group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md">Craftsmanship Details</h3>
+<span class="material-symbols-outlined text-primary group-hover:rotate-45 transition-transform duration-400">add</span>
+</div>
+<div class="mt-8 max-w-2xl">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Every Aurelia Band is forged using the lost-wax casting technique, an ancient method that allows for intricate, organic detailing. We use 100% recycled gold to minimize environmental impact without compromising on structural integrity or luster. The interior is polished to a mirror-silk finish for ultimate comfort.
+                        </p>
+<ul class="mt-6 space-y-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-sm text-primary mt-1">check_circle</span>
+<p class="font-body-md text-body-md">Hand-finished by master goldsmiths</p>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-sm text-primary mt-1">check_circle</span>
+<p class="font-body-md text-body-md">Certified Recycled 18k Solid Gold</p>
+</li>
+</ul>
+</div>
+</div>
+<!-- Shipping & Returns -->
+<div class="py-12 border-b border-secondary/10 group cursor-pointer">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-headline-md">Shipping &amp; Returns</h3>
+<span class="material-symbols-outlined text-primary group-hover:rotate-45 transition-transform duration-400">add</span>
+</div>
+<div class="mt-8 max-w-2xl">
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                            Complimentary worldwide express shipping on all orders. Each piece is made to order to avoid overproduction; please allow 10-14 business days for creation before shipment. We offer a 14-day return window for all standard collection pieces.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Upsell / Related -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-section-gap">
+<h3 class="font-headline-lg text-headline-lg mb-12 text-center">Complete the Narrative</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-primary-container/20">
+<img alt="Earring" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="A pair of minimalist gold hoop earrings with an uneven, hand-forged texture, presented on a dark charcoal background. The lighting is soft and focused, making the gold appear luminous and rich. The composition is balanced and elegant, echoing the artisanal minimalist style of the main product. High-end editorial photography with deep shadows and clean highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX9xhPdxBWsCBICfDUBhx0cL-KlNALDPLOAPKQlp36BWew4zOJSaXZtdpksFctYeWIv0bGc_LM39XwEsKEOj355ve-6h0bxOkDY4no9Ev7fZ3NUcfj5mI6d-h5h4jOqf-kjnUkMkcUs3uouHxd2ZUuF6RGpmBGibUIQzs2u154gtOS6g5qvzdrQQvC5BdR8SwtdyGN1WzoGgoXyDDOYcH3GhRBTr2iuI0bYEbx16pl_udpz18otE5wWq5ZVGnPVpW6dgfeomhOsm0"/>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Aurelia Studs</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">€890.00</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-primary-container/20">
+<img alt="Necklace" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="A delicate gold pendant necklace with a small, textured circular charm, hanging gracefully against a background of soft, folded neutral-toned silk. The lighting is gentle and airy, creating a sense of lightness and understated luxury. The focus is on the fine chain and the artisanal texture of the gold charm. The aesthetic is clean, minimalist, and serene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz5CzmHJCDlMVQvPZHeP4IcVe3zYARzN0EtZe9dJpfeY9j2j8wtdk9Ko4sAm9oJCyGALd71cUGE8GvfGtERSDxaXaZ4Et5B4k3LOXKOdMJhHhZl2xEPPXDeUJgJXjqmDIQBW-PrjAH4pWl3zbclKuvbkSPnraAGuJX3XlHRiRtfG0JLdRI_f3qgQ7e0aaylUwCw7oRN1iXvhhx1Id8B2aDkQh1S6-SA-LX51d3LD_L2A34nY6bAmSRPpbWIrjvb91cjbuLz85HnKw"/>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Aurelia Pendant</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">€1,100.00</p>
+</div>
+<div class="group cursor-pointer">
+<div class="aspect-[3/4] overflow-hidden mb-6 bg-primary-container/20">
+<img alt="Bangle" class="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="A heavy, sculptural gold cuff bracelet with a raw, chiseled finish, resting on a block of dark volcanic stone. The scene is lit with a strong directional light that emphasizes the rugged texture of both the gold and the stone. The mood is powerful and artisanal, celebrating the raw beauty of natural materials. The visual style is high-contrast and sophisticated, maintaining the artisanal minimalism brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ4mlh-sw45K73xvf_9Mr0YYsZtegU9cDu9D4Obv4UpqYBsQCLnGfoxbK4goguwGMoVgfwqq8Vq6XV4kPlBeyvYvYwOlmGiYlZAmx1Yw8sA1ivwt0H-az9xoH5zClrCAakweDgNXsrX9eAkudsrV41x3JYg1ug-BSilGYhWWwqb60Fmq1qufOKlU3ml8i6DPXcFk3qUGOKWPjf3wetvFWwF8upiwPDSi3ebKmXZbrUkSW-5EMJWOvFAYdgAjtTem-AquRrws8JfvY"/>
+</div>
+<h4 class="font-headline-md text-headline-md mb-2">Aurelia Bangle</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">€2,400.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t border-secondary/10">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto gap-12">
+<div class="flex flex-col items-center md:items-start gap-4">
+<h2 class="font-headline-md text-headline-md text-on-surface tracking-widest uppercase">FLOEMA</h2>
+<p class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant">© 2024 FLOEMA. ARTISANAL MINIMALISM.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-6">
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">PRIVACY POLICY</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">TERMS OF SERVICE</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">SHIPPING &amp; RETURNS</a>
+<a class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-400" href="#">CONTACT</a>
+</div>
+</div>
+</footer>
+</body></html>
